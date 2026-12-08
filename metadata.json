@@ -1,0 +1,6 @@
+{
+  "name": "BPA — Sistema de Relatórios de Operação Ambiental",
+  "description": "Sistema para registro diário de operações ambientais do Batalhão de Policiamento Ambiental (PMAC), com edição de fotos, controle de equipes, anexos e geração de relatório oficial em PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
